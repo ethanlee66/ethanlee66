@@ -44,7 +44,6 @@
 
 ### More Projects · 更多作品
 
-- **[ethans-blog](https://github.com/ethanlee66/ethans-blog)** — Personal blog, notes, essays, and interactive engineering labs powered by Cloudflare Workers & React ([ethanforu.blog](https://ethanforu.blog) · [Labs](https://ethanforu.blog/labs))
 - **[t3code](https://github.com/ethanlee66/t3code)** — Personal maintained fork tailored for daily coding-agent workflows (Claude Code, Codex & more)
 
 ### Selected Writing · 精选文章
